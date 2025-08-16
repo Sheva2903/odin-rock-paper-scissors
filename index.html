@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Play Rock, Paper, Scissors!</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    
+    .game-container {
+      margin: 20px 0;
+    }
+    
+    .buttons {
+      margin: 20px 0;
+    }
+    
+    button {
+      font-size: 18px;
+      padding: 15px 25px;
+      margin: 10px;
+      border: 2px solid #333;
+      background-color: #f0f0f0;
+      cursor: pointer;
+      border-radius: 8px;
+    }
+    
+    button:hover {
+      background-color: #ddd;
+    }
+    
+    .score {
+      font-size: 24px;
+      margin: 20px 0;
+    }
+    
+    .result {
+      font-size: 20px;
+      margin: 15px 0;
+      min-height: 25px;
+    }
+    
+    .choices {
+      font-size: 18px;
+      margin: 10px 0;
+    }
+    
+    .winner {
+      font-size: 28px;
+      color: green;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎮 Rock Paper Scissors Game</h1>
+  
+  <div class="game-container">
+    <div class="score">
+      <p>Player: <span id="player-score">0</span> | Computer: <span id="computer-score">0</span></p>
+    </div>
+    
+    <div class="buttons">
+      <button id="rock-btn">🪨 Rock</button>
+      <button id="paper-btn">📄 Paper</button>
+      <button id="scissors-btn">✂️ Scissors</button>
+    </div>
+    
+    <div class="choices" id="choices"></div>
+    <div class="result" id="result"></div>
+    <div class="winner" id="winner"></div>
+    
+    <button id="reset-btn" style="background-color: #ff6b6b; color: white;">🔄 Reset Game</button>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
