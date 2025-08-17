@@ -68,9 +68,9 @@ function displayResult(winner, playerChoice, computerChoice) {
     if (winner === 'tie') {
         message = "It's a tie! 🤝";
     } else if (winner === 'player') {
-        message = `You win this round! 🎉 ${playerChoice} beats ${computerChoice}`;
+        message = `You win this round! 🎉 ${playerChoice.toUpperCase()} beats ${computerChoice.toUpperCase()}`;
     } else {
-        message = `Computer wins this round! 😔 ${computerChoice} beats ${playerChoice}`;
+        message = `Computer wins this round! 😔 ${computerChoice.toUpperCase()} beats ${playerChoice.toUpperCase()}`;
     }
     
     resultElement.textContent = message;
@@ -86,12 +86,14 @@ function checkGameWinner() {
     }
 }
 
+// Make the buttons unclickable
 function disableGameButtons() {
     rockBtn.disabled = true;
     paperBtn.disabled = true;
     scissorsBtn.disabled = true;
 }
 
+// Make the buttons clickable again after resetting the game
 function enableGameButtons() {
     rockBtn.disabled = false;
     paperBtn.disabled = false;

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML + JavaScript Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+        
+        .example-section {
+          margin: 30px 0;     /* Space OUTSIDE the element - creates distance from other elements */
+          padding: 20px;      /* Space INSIDE the element - creates distance from content to border */
+          border: 2px solid #ddd;
+          border-radius: 8px;
+        }
+        
+        input, button {
+            padding: 10px;
+            margin: 5px;
+            font-size: 16px;
+        }
+        
+        button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        
+        button:hover {
+            background-color: #45a049;
+        }
+        
+        .output {
+            margin: 15px 0;
+            padding: 10px;
+            background-color: #f9f9f9;
+            border-left: 4px solid #4CAF50;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎯 HTML + JavaScript Examples</h1>
+
+    <!-- EXAMPLE 1: Simple Button -->
+    <div class="example-section">
+        <h2>Example 1: Simple Button</h2>
+        <p><strong>HTML:</strong> Create a button</p>
+        <button id="simple-btn">Click Me!</button>
+        <div class="output" id="simple-output">Click the button to see the magic! ✨</div>
+    </div>
+
+    <!-- EXAMPLE 2: Text Input + Button -->
+    <div class="example-section">
+        <h2>Example 2: Text Input + Button</h2>
+        <p><strong>HTML:</strong> Text input + Button that processes the input</p>
+        <input type="text" id="name-input" placeholder="Enter your name">
+        <button id="greet-btn">Greet Me!</button>
+        <div class="output" id="greet-output">Your greeting will appear here...</div>
+    </div>
+
+    <!-- EXAMPLE 3: Multiple Buttons -->
+    <div class="example-section">
+        <h2>Example 3: Multiple Buttons (Calculator)</h2>
+        <p><strong>HTML:</strong> Multiple buttons with different functions</p>
+        <input type="number" id="num1" placeholder="First number">
+        <input type="number" id="num2" placeholder="Second number">
+        <br><br>
+        <button id="add-btn">Add (+)</button>
+        <button id="subtract-btn">Subtract (-)</button>
+        <button id="multiply-btn">Multiply (×)</button>
+        <button id="divide-btn">Divide (÷)</button>
+        <div class="output" id="calc-output">Result will appear here...</div>
+    </div>
+
+    <!-- EXAMPLE 4: Form with Multiple Inputs -->
+    <div class="example-section">
+        <h2>Example 4: Form with Multiple Inputs</h2>
+        <p><strong>HTML:</strong> Form with different input types</p>
+        <input type="text" id="user-name" placeholder="Your name">
+        <input type="email" id="user-email" placeholder="Your email">
+        <select id="user-age">
+            <option value="">Select age range</option>
+            <option value="18-25">18-25</option>
+            <option value="26-35">26-35</option>
+            <option value="36+">36+</option>
+        </select>
+        <br><br>
+        <button id="submit-form">Submit Form</button>
+        <button id="clear-form">Clear Form</button>
+        <div class="output" id="form-output">Fill out the form and submit...</div>
+    </div>
+
+    <script src="example.js"></script>
+</body>
+</html>

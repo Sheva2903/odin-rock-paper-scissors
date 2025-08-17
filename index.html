@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Play Rock, Paper, Scissors!</title>
-  <style>
+  <!-- <style>
     body {
       font-family: Arial, sans-serif;
       text-align: center;
@@ -56,13 +56,15 @@
       color: green;
       margin: 20px 0;
     }
-  </style>
+  </style> -->
 </head>
 <body>
   <h1>🎮 Rock Paper Scissors Game</h1>
   
   <div class="game-container">
     <div class="score">
+      <!-- Use <span> to easily update scores:
+        The labels are static, while the scores are changing each round. -->
       <p>Player: <span id="player-score">0</span> | Computer: <span id="computer-score">0</span></p>
     </div>
     
@@ -75,8 +77,8 @@
     <div class="choices" id="choices"></div>
     <div class="result" id="result"></div>
     <div class="winner" id="winner"></div>
-    
-    <button id="reset-btn" style="background-color: #ff6b6b; color: white;">🔄 Reset Game</button>
+
+    <button id="reset-btn">🔄 Reset Game</button>
   </div>
   
   <script src="script.js"></script>
